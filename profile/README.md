@@ -1,4 +1,3 @@
-markdown
 # bastel-code-org ✂️
 
 Willkommen bei **bastel-code-org** – hier entstehen Open-Source-Projekte, Tools und Experimente rund um Softwareentwicklung (u. a. für Swift, macOS und iOS).
