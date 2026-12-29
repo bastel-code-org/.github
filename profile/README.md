@@ -1,6 +1,8 @@
 # bastel-code-org ✂️
 
-Willkommen bei **bastel-code-org** – hier entstehen Open-Source-Projekte, Tools und Experimente rund um Softwareentwicklung (u. a. für Swift, macOS und iOS).
+Willkommen bei **bastel-code-org** – hier entstehen Open-Source-Projekte.
+
+„Meine Spielwiese für Softwareentwicklung: Tools und Experimente aus verschiedenen Welten – Web mit PHP & MySQL, Cross-Platform-Tools mit Go (auch unter Windows) und natives Coding mit Swift für macOS & iOS.“
 
 ## Projekte
 
