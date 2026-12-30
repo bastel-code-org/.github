@@ -6,10 +6,15 @@ Willkommen bei **bastel-code-org** – hier entstehen Open-Source-Projekte.
 
 ## Projekte
 
-* **[ImageScheduler](https://github.com)** – Zeitgesteuerte Bildanzeige (einmalige Zeitfenster, tägliche, wöchentliche, monatliche oder jährliche Wiederholungen, Prioritäten und Fallback) mit Views für SwiftUI, AppKit und UIKit.
+### Swift
 
-* **[MoveToApplications](https://github.com)**
-* **[go-movetoapplications](https://github.com)**
+* **[ImageScheduler](https://github.com/bastel-code-org/ImageScheduler)** – Zeitgesteuerte Bildanzeige (einmalige Zeitfenster, tägliche, wöchentliche, monatliche oder jährliche Wiederholungen, Prioritäten und Fallback) mit Views für SwiftUI, AppKit und UIKit.
+* **[MoveToApplications](https://github.com/bastel-code-org/MoveToApplications)** – Bietet beim Start einer macOS-App an, sie in den Programme-Ordner zu verschieben, mit einem einzigen Aufruf.
+
+### Go
+
+* **[go-imagescheduler](https://github.com/bastel-code-org/go-imagescheduler)** – Das Gegenstück zu ImageScheduler: bestimmt, welches Bild gerade an der Reihe ist, und meldet jeden Wechsel. Für macOS, Windows und Linux.
+* **[go-movetoapplications](https://github.com/bastel-code-org/go-movetoapplications)** – Das Gegenstück zu MoveToApplications für macOS-Apps in Go, z. B. mit Wails oder Fyne.
 
 ---
 
